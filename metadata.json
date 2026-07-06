@@ -1,0 +1,6 @@
+{
+  "name": "Huot Theara CV",
+  "description": "Professional online CV and portfolio for Huot Theara, a sales and marketing professional based in Phnom Penh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
